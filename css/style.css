@@ -1,0 +1,150 @@
+.body {
+  margin: 0px;
+  padding: 0px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 10px auto;
+}
+.logo img {
+  width: 25%;
+}
+.about {
+  text-align: center;
+}
+.about h3 {
+  font-size: 20px;
+}
+.menu {
+  display: flex;
+  justify-content: center;
+  height: 50px;
+  margin: 20px auto;
+  background-color: #0ec0c3;
+}
+.content {
+  margin: 0.8%;
+}
+.content-left {
+  width: 20%;
+}
+.content-left-box {
+  border: 1px solid #0ec0c3;
+  margin-bottom: 10%;
+  padding-top: 0px;
+}
+.content-left-box h4 {
+  background-color: #e1eded;
+  color: #10b1e8;
+  padding: 2%;
+  margin: 0px;
+}
+.content-left-box h4 span img {
+  width: 34px;
+  height: 30px;
+  margin: auto 1%;
+  margin-right: 4%;
+}
+.content-left-box p {
+  margin-left: 2%;
+  margin-top: 2%;
+}
+.content-right {
+  width: 80%;
+}
+.content-right-img img {
+  width: 100%;
+}
+.content-right-title {
+  text-align: center;
+  color: #0ec0c3;
+  border: 1px solid black;
+  margin: 2% auto;
+  padding: 2% auto;
+  box-shadow: 2px 4px 4px rgba(0, 0, 0, 0.3);
+}
+.content-right-title h2 {
+  margin: 1%;
+}
+.content-right-tour {
+  border: 1px solid black;
+  box-shadow: 2px 4px 4px rgba(0, 0, 0, 0.3);
+  margin: 20px auto;
+  padding: 1%;
+}
+.content-right-tour-img {
+  width: 40%;
+  padding: 0px;
+}
+.content-right-tour-img img {
+  width: 100%;
+  height: 340px;
+}
+.content-right-tour-text {
+  width: 60%;
+  padding: 1%;
+}
+.content-right-tour-text h4 {
+  color: #f4702e;
+}
+.content-right-tour-text h2 {
+  color: #10b1e8;
+}
+.booknow {
+  background-color: #10b1e8;
+  display: inline-block;
+  margin-left: 83%;
+  margin-top: 10%;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px;
+}
+.footer {
+  margin-top: 20px;
+  background-color: #1ac0c3;
+  padding: 1%;
+  text-align: center;
+  color: white;
+}
+@media only screen and (max-width: 768px) {
+  .header {
+    display: flex;
+    flex-direction: column;
+  }
+  .logo {
+    text-align: center;
+    margin-bottom: 5%;
+  }
+  .navbar-header {
+    width: 100vw;
+  }
+  .content-left {
+    width: 100%;
+  }
+  .content-right {
+    width: 100%;
+  }
+  .content-right-tour-img,
+  .content-right-tour-text {
+    width: 100%;
+  }
+  .booknow {
+    background-color: #10b1e8;
+    display: inline-block;
+    margin-left: 35%;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    padding: 10px 15px;
+  }
+  .content-right-title h2 {
+    margin: 20px;
+  }
+  .content-right-title {
+    margin: 20px auto;
+  }
+}
